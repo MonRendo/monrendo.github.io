@@ -1,6 +1,6 @@
 # Politique de confidentialité de Rendo
 
-*Dernière mise à jour : 15 décembre 2026*
+*Dernière mise à jour : 17 décembre 2026*
 
 Chez Rendo, on part d'un principe simple : **tes chiffres sont à toi**. L'application ne collecte que ce qui est nécessaire pour calculer ton revenu, sans publicité ni pistage.
 
@@ -12,8 +12,8 @@ Contact : **contact@monrendo.fr**
 ## 2. Ce que Rendo ne collecte pas
 
 - **Pas de localisation** ni de GPS ;
-- pas d'accès à ton appareil photo, à tes contacts ni à tes photos (quand l'import sera disponible : seulement au fichier que tu choisis d'importer, voir la section 4) ;
-- **pas de publicité, pas de pistage**, pas d'outil d'analyse d'audience ;
+- pas d'accès à ton appareil photo, à tes contacts ni à ta galerie de photos : pour l'import, Rendo ne reçoit que les captures d'écran que tu choisis toi-même (voir la section 4) ;
+- **pas de publicité, pas de pistage**, pas d'outil d'analyse d'audience (seule exception, technique : sur Android, l'outil de lecture des captures envoie à Google des statistiques sur son fonctionnement, voir la section 4) ;
 - **aucune donnée de santé** : il est interdit de saisir le nom ou des informations de santé d'un client ou d'un patient (voir les [conditions d'utilisation](/conditions)).
 
 ## 3. Les données que tu saisis
@@ -37,12 +37,14 @@ Pour calculer ton revenu, Rendo enregistre les informations que tu saisis toi-m�
 
 Cette sauvegarde est hébergée par Supabase, **en France (région Paris)**. Chaque utilisateur ne peut accéder qu'à ses propres données.
 
-**Import de captures d'écran et de relevés (fonction à venir).** Rendo te proposera bientôt d'importer une capture d'écran ou un relevé de plateforme (PDF) pour pré-remplir tes recettes. Ce sera toujours à ton initiative :
+**Import de captures d'écran.** Tu peux importer des captures d'écran de ton appli de courses (par exemple Uber) pour pré-remplir tes recettes. C'est toujours toi qui le décides :
 
-- Rendo n'accède qu'au fichier que tu choisis, jamais au reste de tes photos ou de tes documents ;
-- la lecture se fait **sur ton téléphone** : le fichier n'est envoyé à aucun serveur ;
-- seuls les **montants et les dates** que tu vérifies et valides sont enregistrés ;
-- l'image, le texte complet du document et les informations personnelles qu'il contient (noms, adresses, numéros de téléphone, lieux de prise en charge ou de dépose) ne sont **jamais conservés**.
+- **Ce que Rendo reçoit** : uniquement les captures que tu sélectionnes dans le sélecteur de photos de ton téléphone (6 au plus à la fois), jamais le reste de tes photos. Rendo n'a pas besoin d'autorisation d'accès à ta galerie.
+- **Ce qui est lu** : le texte visible sur la capture (dates, montants, pourboires, temps en ligne) et, sur une capture de la semaine, les couleurs du graphique, pour savoir quels jours ont des courses.
+- **Où c'est traité** : **uniquement sur ton téléphone**, par l'outil de lecture de texte intégré au téléphone (Apple Vision sur iPhone, Google ML Kit sur Android). Ni l'image ni le texte lu ne sont envoyés à un serveur, ni à Rendo ni à un tiers.
+- **Ce qui est enregistré** : seulement ce que tu vérifies et valides : la plateforme, le jour, les gains, les pourboires et, si tu les acceptes, tes heures estimées. Rendo garde aussi une **empreinte** de chaque capture importée (un code calculé à partir de la capture, qui ne permet pas de retrouver son contenu), avec le jour, la plateforme et la date de l'import, pour ne jamais compter deux fois la même capture. Comme tes autres données, ces informations restent sur ton téléphone, et dans ta sauvegarde en ligne si tu as un compte.
+- **Ce qui n'est jamais conservé** : le texte complet de la capture et les informations personnelles qu'elle peut contenir (noms, adresses, numéros de téléphone, lieux de prise en charge ou de dépose). Le texte lu n'est gardé que le temps de l'écran d'import. L'image n'est ni enregistrée dans tes données Rendo ni sauvegardée en ligne : l'image est effacée juste après la lecture (la copie que le sélecteur de photos fait pour Rendo ; l'original reste dans ta galerie).
+- **Sur Android**, l'outil de lecture de Google (ML Kit) envoie à Google, de façon chiffrée, des informations techniques sur son propre fonctionnement, pour le diagnostic et les statistiques d'utilisation : modèle et version du téléphone, nom et version de l'appli, un identifiant propre à l'installation (qui ne sert pas à t'identifier), performances, format et résolution de l'image, taille des données traitées et codes d'erreur. Elles ne contiennent **ni l'image ni le texte lu**, et Google indique ne pas les transmettre à des tiers.
 
 ## 5. Pourquoi nous utilisons tes données
 
@@ -63,9 +65,10 @@ Rendo fait appel à quelques prestataires, qui ne reçoivent que ce dont ils ont
 | Prestataire | Rôle | Données reçues | Localisation |
 |---|---|---|---|
 | **Supabase** | Compte et sauvegarde en ligne | E-mail, sauvegarde, adresse IP, type d'appareil | Serveurs en France (Paris) ; société américaine |
-| **Resend** | Envoi du code de connexion par e-mail | Adresse e-mail, contenu du message | Serveurs en Irlande (Union européenne) ; société américaine |
+| **Resend** | Envoi du code de connexion par e-mail | Adresse e-mail, contenu du message | Données du compte, e-mails envoyés et journaux d'envoi stockés aux États-Unis ; société américaine |
 | **RevenueCat** | Gestion de l'abonnement | Identifiant client, historique d'achats, pays de la boutique, modèle de téléphone, version de l'appli | États-Unis |
 | **Apple / Google** | Paiement de l'abonnement et essai gratuit | Informations de paiement (gérées directement par eux) | Selon leurs politiques |
+| **Google (ML Kit, Android seulement)** | Lecture du texte des captures, sur le téléphone | Informations techniques (modèle du téléphone, version de l'appli, identifiant d'installation, performances, erreurs) ; jamais l'image ni le texte lu | Selon la politique de Google |
 
 **Transferts hors de l'Union européenne.** Certains prestataires sont américains. Ces transferts sont encadrés par les garanties prévues par le RGPD (clauses contractuelles types de la Commission européenne et, le cas échéant, certification au Data Privacy Framework).
 
@@ -73,8 +76,9 @@ Rendo fait appel à quelques prestataires, qui ne reçoivent que ce dont ils ont
 
 - **Sur ton téléphone** : jusqu'à ce que tu les effaces ou que tu désinstalles l'application ;
 - **Compte et sauvegarde en ligne** : tant que ton compte existe, puis **effacement immédiat** à la suppression du compte ;
-- **Copies de secours techniques** : les copies de secours techniques de notre hébergeur sont effacées automatiquement à l'issue de leur durée de conservation ;
-- **Journaux de connexion et d'envoi d'e-mails** : conservés pour une durée limitée par nos prestataires, pour la sécurité, puis supprimés automatiquement ;
+- **Copies de secours techniques** : notre hébergeur Supabase ne fait pas de copie de secours automatique de la base avec notre formule actuelle ; si cela change, ces copies seront conservées 7 jours au plus, puis effacées automatiquement ;
+- **Journaux techniques de Supabase** (connexions au service, base de données) : 1 jour ; **journal des connexions au compte** : 24 heures. Ils sont ensuite supprimés automatiquement ;
+- **E-mails de code de connexion et journaux d'envoi chez Resend** : 30 jours, puis supprimés automatiquement ;
 - **Données d'abonnement chez RevenueCat** : conservées pour la gestion de ton abonnement ; tu peux demander leur effacement à contact@monrendo.fr ;
 - **Historique d'achats chez Apple ou Google** : conservé par eux, selon leurs propres règles.
 
@@ -90,6 +94,8 @@ Tu peux supprimer ton compte à tout moment dans l'application : **Paramètres �
 ## 9. Tes droits
 
 Conformément au RGPD, tu disposes à tout moment des droits suivants sur tes données : **accès, rectification, effacement, limitation, opposition et portabilité**.
+
+Tu peux aussi définir des **directives sur le sort de tes données après ton décès** (conservation, effacement, communication), comme le prévoit la loi Informatique et Libertés (article 85).
 
 Pour les exercer, écris à **contact@monrendo.fr**. Nous te répondrons dans un délai d'un mois maximum.
 
