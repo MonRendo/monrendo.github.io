@@ -1,6 +1,6 @@
 # Politique de confidentialité de Rendo
 
-*Dernière mise à jour : 16 décembre 2026*
+*Dernière mise à jour : 17 décembre 2026*
 
 Chez Rendo, on part d'un principe simple : **tes chiffres sont à toi**. L'application ne collecte que ce qui est nécessaire pour calculer ton revenu, sans publicité ni pistage.
 
