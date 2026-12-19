@@ -1,6 +1,6 @@
 # Politique de confidentialité de Rendo
 
-*Dernière mise à jour : 17 décembre 2026*
+*Dernière mise à jour : 19 décembre 2026*
 
 Chez Rendo, on part d'un principe simple : **tes chiffres sont à toi**. L'application ne collecte que ce qui est nécessaire pour calculer ton revenu, sans publicité ni pistage.
 
@@ -65,12 +65,12 @@ Rendo fait appel à quelques prestataires, qui ne reçoivent que ce dont ils ont
 | Prestataire | Rôle | Données reçues | Localisation |
 |---|---|---|---|
 | **Supabase** | Compte et sauvegarde en ligne | E-mail, sauvegarde, adresse IP, type d'appareil | Serveurs en France (Paris) ; société américaine |
-| **Resend** | Envoi du code de connexion par e-mail | Adresse e-mail, contenu du message | Données du compte, e-mails envoyés et journaux d'envoi stockés aux États-Unis ; société américaine |
+| **Resend** | Envoi du code de connexion par e-mail | Adresse e-mail, contenu du message | E-mails envoyés depuis des serveurs situés dans l'Union européenne (Irlande) ; données du compte, e-mails envoyés et journaux d'envoi stockés aux États-Unis ; société américaine |
 | **RevenueCat** | Gestion de l'abonnement | Identifiant client, historique d'achats, pays de la boutique, modèle de téléphone, version de l'appli | États-Unis |
 | **Apple / Google** | Paiement de l'abonnement et essai gratuit | Informations de paiement (gérées directement par eux) | Selon leurs politiques |
 | **Google (ML Kit, Android seulement)** | Lecture du texte des captures, sur le téléphone | Informations techniques (modèle du téléphone, version de l'appli, identifiant d'installation, performances, erreurs) ; jamais l'image ni le texte lu | Selon la politique de Google |
 
-**Transferts hors de l'Union européenne.** Certains prestataires sont américains. Ces transferts sont encadrés par les garanties prévues par le RGPD (clauses contractuelles types de la Commission européenne et, le cas échéant, certification au Data Privacy Framework).
+**Transferts hors de l'Union européenne.** Certains prestataires sont américains. Ces transferts sont encadrés par les garanties prévues par le RGPD (clauses contractuelles types de la Commission européenne et, le cas échéant, certification au Data Privacy Framework). Pour Resend, les transferts vers les États-Unis reposent sur les clauses contractuelles types de la Commission européenne, intégrées à son accord de traitement des données ; Resend indique aussi participer au Data Privacy Framework UE–États-Unis.
 
 ## 7. Combien de temps nous gardons tes données
 
