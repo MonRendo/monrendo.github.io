@@ -70,7 +70,7 @@ Rendo fait appel à quelques prestataires, qui ne reçoivent que ce dont ils ont
 | **Apple / Google** | Paiement de l'abonnement et essai gratuit | Informations de paiement (gérées directement par eux) | Selon leurs politiques |
 | **Google (ML Kit, Android seulement)** | Lecture du texte des captures, sur le téléphone | Informations techniques (modèle du téléphone, version de l'appli, identifiant d'installation, performances, erreurs) ; jamais l'image ni le texte lu | Selon la politique de Google |
 
-**Transferts hors de l'Union européenne.** Certains prestataires sont américains. Ces transferts sont encadrés par les garanties prévues par le RGPD (clauses contractuelles types de la Commission européenne et, le cas échéant, certification au Data Privacy Framework). Pour Resend, les transferts vers les États-Unis reposent sur les clauses contractuelles types de la Commission européenne, intégrées à son accord de traitement des données ; Resend indique aussi participer au Data Privacy Framework UE–États-Unis.
+**Transferts hors de l'Union européenne.** Certains prestataires sont américains. Ces transferts sont encadrés par les garanties prévues par le RGPD (clauses contractuelles types de la Commission européenne et, le cas échéant, certification au Data Privacy Framework). Pour Resend, les transferts vers les États-Unis reposent sur les clauses contractuelles types de la Commission européenne, intégrées à son accord de traitement des données ; Resend participe aussi au Data Privacy Framework UE–États-Unis.
 
 ## 7. Combien de temps nous gardons tes données
 
